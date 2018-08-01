@@ -1,8 +1,8 @@
-Welcome to the Bitcoin Prime / Primecoin Wiki
+**Welcome to the Bitcoin Prime / Primecoin Wiki**
 
 
 Resources; 
-
+[0.16 Full Node Wallet] (https://bitcointalk.org/index.php?topic=4454417)
 
 Technical; 
 
